@@ -569,8 +569,7 @@ button:hover {
     border-radius: 5px;
 }
 
-.capstone-image-placeholder,
-.capstone-video-placeholder {
+.capstone-video {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -590,7 +589,7 @@ button:hover {
     text-align: center;
 }
 
-.capstone-video-placeholder {
+.capstone-video {
     aspect-ratio: 16 / 9;
     max-height: 600px;
     min-height: 250px;
