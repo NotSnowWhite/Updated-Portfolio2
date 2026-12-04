@@ -6,6 +6,10 @@
     box-sizing: border-box;
 }
 
+html {
+    zoom: 0.75;
+}
+
 :root {
     --primary: #b43e8f;
     --secondary: #B8D0EB;
@@ -147,7 +151,7 @@ nav ul {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6rem;
+    gap: 4rem;
     margin: 0 15rem;
 }
 
